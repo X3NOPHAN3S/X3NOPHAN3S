@@ -4,7 +4,9 @@
 
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\color{#f1d3a8}\Huge{\textsf{Your Cursiosity Won't Go Too Far .}}$
+
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\color{#f1d3a8}\Huge{\textsf{Your Cursiosity Won't Go Too Far .}}$
                                                
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ![](https://komarev.com/ghpvc/?username=X3NOPHAN3S&color=000064&style=for-the-badge&label=Victims)
 
